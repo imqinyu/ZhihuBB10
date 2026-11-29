@@ -1,7 +1,8 @@
 1
-97
+105
 AboutPage.qml
 AccountsPage.qml
+barinstall.sh
 CommentItem.qml
 CommentsPage.qml
 daily/api.js
@@ -69,6 +70,7 @@ icons/action_search.png
 icons/ca_contact_blacklist.png
 icons/ca_notification_focus.png
 icons/ca_recent_contacts.png
+icons/GridIconDownloads.png
 icons/ic_accounts.png
 icons/ic_add_contact.png
 icons/ic_all.png
@@ -87,6 +89,8 @@ icons/ic_resume.png
 icons/ic_sb_notes.png
 icons/ic_sb_textmessage.png
 icons/ic_search_by_subject.png
+icons/ic_status.png
+icons/ic_sync.png
 icons/maps_ic_done.png
 ic_launcher.png
 images/profile_background.jpg
@@ -96,4 +100,8 @@ main.qml
 Messages.js
 SearchPage.qml
 SettingsPage.qml
+SoftwareUpdatePage.qml
+update-cacert.pem
+update-source.ini
+updatehis.md
 UserDetailPage.qml

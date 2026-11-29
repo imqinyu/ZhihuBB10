@@ -2,7 +2,7 @@
 <qnx xmlns="http://www.qnx.com/schemas/application/1.0">
     <id>com.fremantle.Zhihu</id>
     <name>Zhihu</name>
-    <versionNumber>0.3.3</versionNumber>
+    <versionNumber>1.0.1</versionNumber>
     <buildId>1</buildId>
     <description>Native Zhihu for BlackBerry 10</description>
     <icon>
