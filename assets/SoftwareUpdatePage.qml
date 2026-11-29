@@ -5,9 +5,6 @@ Page {
     id: page
     property variant navigator
     property variant updater
-    property Page settingsView
-    property Page historyView
-    property Page detailsView
 
     titleBar: TitleBar {
         title: qsTr("软件更新")
@@ -38,11 +35,7 @@ Page {
             objectName: "settingsAction"
             title: qsTr("更新设置")
             ActionBar.placement: ActionBarPlacement.OnBar
-            onTriggered: {
-                if (!page.settingsView)
-                    page.settingsView = settingsPage.createObject(page.navigator)
-                page.navigator.push(page.settingsView)
-            }
+            onTriggered: page.navigator.push(settingsPage.createObject(page.navigator))
         },
         ActionItem {
             objectName: "historyAction"
@@ -50,11 +43,7 @@ Page {
             ActionBar.placement: ActionBarPlacement.OnBar
             imageSource: "asset:///icons/ic_status.png"
             enabled: updater.historyAvailable
-            onTriggered: {
-                if (!page.historyView)
-                    page.historyView = historyPage.createObject(page.navigator)
-                page.navigator.push(page.historyView)
-            }
+            onTriggered: page.navigator.push(historyPage.createObject(page.navigator))
         },
         ActionItem {
             objectName: "localBarAction"
@@ -202,11 +191,10 @@ Page {
                     onTriggered: {
                         if (dataModel.itemType(indexPath) === "item") {
                             var entry = dataModel.data(indexPath)
-                            if (!page.detailsView)
-                                page.detailsView = historyDetails.createObject(page.navigator)
-                            if (page.detailsView) {
-                                page.detailsView.loadEntry(entry)
-                                page.navigator.push(page.detailsView)
+                            var details = historyDetails.createObject(page.navigator)
+                            if (details) {
+                                details.loadEntry(entry)
+                                page.navigator.push(details)
                             }
                         }
                     }
